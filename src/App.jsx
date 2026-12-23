@@ -1,12 +1,12 @@
 // import Login from "./components/Auth/Login"
-import EmplyoeeDashboard from "./components/Dashboard/EmplyoeeDashboard"
+// import EmplyoeeDashboard from "./components/Dashboard/EmplyoeeDashboard"
 
 
 const App = () => {
   return (
     <div className="text-center">
       {/* <Login/> */}
-      <EmplyoeeDashboard/>
+      {/* <EmplyoeeDashboard/> */}
     </div>
   )
 }
